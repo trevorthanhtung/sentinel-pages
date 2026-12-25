@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service - Sentinel</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --fg: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    h1 { font-size: 1.875rem; margin: 0 0 8px; }
+    h2 { font-size: 1.125rem; margin: 28px 0 8px; }
+    p { color: var(--muted); }
+    a { color: var(--fg); }
+    .meta { font-size: 0.875rem; margin-bottom: 24px; }
+    nav {
+      display: flex;
+      gap: 20px;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Terms of Service</h1>
+    <p class="meta">Effective date: December 25, 2026</p>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>
+      By using Sentinel, you agree to these Terms of Service and to use the application
+      only with accounts and services you are authorized to access.
+    </p>
+
+    <h2>2. Permitted Use</h2>
+    <p>
+      Sentinel is provided as a local developer utility to inspect account status and
+      quota information. You are responsible for maintaining the security of your device
+      and any credentials stored locally.
+    </p>
+
+    <h2>3. Disclaimer</h2>
+    <p>
+      Sentinel is provided "as is" without warranties of any kind. Availability and
+      accuracy of quota data depend on upstream service APIs.
+    </p>
+
+    <h2>4. Contact</h2>
+    <p>
+      Questions regarding these terms may be sent to
+      <a href="mailto:trevorthanhtung@gmail.com">trevorthanhtung@gmail.com</a>.
+    </p>
+
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+  </main>
+</body>
+</html>

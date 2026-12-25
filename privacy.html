@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Sentinel</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --fg: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    h1 { font-size: 1.875rem; margin: 0 0 8px; }
+    h2 { font-size: 1.125rem; margin: 28px 0 8px; }
+    p, li { color: var(--muted); }
+    a { color: var(--fg); }
+    .meta { font-size: 0.875rem; margin-bottom: 24px; }
+    nav {
+      display: flex;
+      gap: 20px;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 25, 2026</p>
+
+    <p>
+      Sentinel is a local-first desktop application. This Privacy Policy explains how
+      Sentinel handles information when you sign in with Google OAuth.
+    </p>
+
+    <h2>1. Information We Access</h2>
+    <ul>
+      <li>Basic Google profile information (email address, display name, and profile identifier) to identify the connected account in your local dashboard.</li>
+      <li>Authorized Google Cloud OAuth tokens used solely to query service status and model quota information requested by you from your device.</li>
+    </ul>
+
+    <h2>2. Local Storage and Data Sharing</h2>
+    <p>
+      All account metadata and OAuth tokens are stored locally on your own machine.
+      Sentinel does not sell, rent, or transmit your personal data or tokens to external
+      analytics servers or third parties.
+    </p>
+
+    <h2>3. Data Retention and Revocation</h2>
+    <p>
+      You can remove any connected account directly inside Sentinel at any time, or
+      revoke Sentinel's access from your
+      <a href="https://myaccount.google.com/permissions">Google Account Permissions</a>
+      page.
+    </p>
+
+    <h2>4. Contact</h2>
+    <p>
+      For privacy questions, contact
+      <a href="mailto:trevorthanhtung@gmail.com">trevorthanhtung@gmail.com</a>.
+    </p>
+
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </main>
+</body>
+</html>
